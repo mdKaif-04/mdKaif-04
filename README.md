@@ -6,8 +6,6 @@
 
 Backend architecture, distributed microservices, and applied AI engineering are where my passion and daily work meet. I specialize in building scalable, multi-tenant AI agent systems, Model Context Protocol (MCP) servers, and high-efficiency LLM pipelines using **TypeScript** and **Node.js**. Always open to discussing backend systems, AI agents, and new engineering opportunities!
 
-<img align="right" width="250" alt="Coding Cat" src="./assets/coding.webp" />
-
 ### What I'm Currently Working On:
 
 - 🤖 &nbsp; **AI Agent Systems:** Multi-tenant microservices, long-term memory, and workflow orchestration
