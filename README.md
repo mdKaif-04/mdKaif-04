@@ -1,6 +1,6 @@
 ## Hey 👋, I'm Mohammad Kaif — Software Developer (Backend & AI) 👨‍💻
 
-<img src="https://raw.githubusercontent.com/AkashRajpurohit/AkashRajpurohit/master/assets/github-snake-dark.svg" />
+<img src="https://githubusercontent.com" />
 
 ### Glad to see you here!
 
@@ -24,20 +24,14 @@ Backend architecture, distributed microservices, and applied AI engineering are 
 ### Languages & Tech Stack:
 
 **Languages & Backend**  
-<code><img height="35" src="https://githubusercontent.com" alt="typescript"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="javascript"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="nodejs"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="python"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="express"></code>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" />
+</a>
 
 **Frontend, Databases & DevOps**  
-<code><img height="35" src="https://githubusercontent.com" alt="angular"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="react"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="mysql"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="postgresql"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="redis"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="docker"></code>
-<code><img height="35" src="https://githubusercontent.com" alt="git"></code>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" />
+</a>
 
 **AI & LLM Ecosystem**  
 `LangChain` • `LangGraph` • `Model Context Protocol (MCP)` • `OpenAI` • `Anthropic` • `Gemini` • `RAG` • `Prompt Caching` • `OpenTelemetry`
